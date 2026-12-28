@@ -1,38 +1,106 @@
 # AI Brow Advisor
 
-An AI-powered eyebrow styling web application built with React, JavaScript, and MediaPipe.
+An interactive web application that uses facial landmark detection to recommend eyebrow styles based on facial proportions.
 
-## Project Overview
+Built with React, JavaScript, Vite, and Google MediaPipe.
 
-AI Brow Advisor is a web application that uses computer vision and facial landmark detection to analyze facial proportions and explore personalized eyebrow styling recommendations.
+## Features
 
-The project aims to help users discover eyebrow styles that complement their facial features.
+- Detect 478 facial landmarks using MediaPipe Face Landmarker.
+- Estimate seven face shapes based on facial proportions.
+- Recommend personalized eyebrow styles.
+- Preview four eyebrow styles through interactive hover animations.
+- Overlay eyebrow guides directly on uploaded photos.
+- Compare original photos, eyebrow guides, and facial landmarks.
+- Process images locally in the browser for user privacy.
 
-## Current Features
+## Tech Stack
 
-### 1. Image Upload
-- Developed an image upload component using React.
-- Provides an interface for users to submit facial images for analysis.
+| Technology | Purpose |
+|------------|---------|
+| React | Component-based user interface |
+| JavaScript | Facial analysis and application logic |
+| Vite | Development and build tooling |
+| MediaPipe | Facial landmark detection |
+| SVG | Interactive eyebrow visualization |
+| CSS | Responsive design and animations |
+| WebAssembly | Browser-based model execution |
 
-### 2. Facial Landmark Detection
-- Integrated MediaPipe for facial landmark detection.
-- Identifies facial landmarks that can be used to measure facial proportions.
+## How It Works
 
-### 3. Face Shape Analysis
-- Developed JavaScript logic to calculate facial proportions using detected landmarks.
-- Uses measurements such as forehead width and face length.
-- Implements rule-based analysis for face shape classification, including oval, round, square, heart, diamond, oblong, and triangle face shapes.
+1. The user uploads a portrait.
+2. MediaPipe detects facial landmarks.
+3. The application calculates facial measurements and ratios.
+4. A rule-based algorithm estimates the user's face shape.
+5. The application recommends an eyebrow style and displays an interactive preview.
 
-## Planned Features
+## Supported Face Shapes
 
-### 1. Personalized Eyebrow Recommendations
-- Recommend eyebrow shapes based on detected facial characteristics.
-- Provide explanations for why certain eyebrow styles may complement different face shapes.
-- Support five eyebrow styling options.
+- Oval
+- Round
+- Square
+- Heart
+- Diamond
+- Oblong
+- Triangle
 
-### 2. Virtual Eyebrow Try-On
-- Overlay different eyebrow styles on uploaded facial images.
-- Allow users to compare eyebrow shapes visually.
-- Adjust eyebrow position and appearance using facial landmarks.
+## Eyebrow Styles
 
-### 3. Real
+- Straight
+- Soft Arch
+- High Arch
+- Rounded
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 24 (recommended)
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/AshleyLee-HangYing/ai-brow-advisor.git
+cd ai-brow-advisor
+```
+
+Install dependencies:
+
+```bash
+npm ci
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+### Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Privacy
+
+All facial analysis is performed locally in the browser.
+Uploaded photos are not sent to an external server or stored by the application.
+
+## Limitations
+
+Face shape classification uses geometric heuristics and may be affected by lighting, camera angles, and facial expressions. Recommendations are intended for styling guidance.
+
+## Author
+
+Ashley Lee  
+Computer Science, University of Washington
+
+[GitHub](https://github.com/AshleyLee-HangYing)
