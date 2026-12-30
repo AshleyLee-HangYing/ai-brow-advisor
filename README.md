@@ -3,6 +3,7 @@
 I built this React app to explore how computer vision could help someone try out different eyebrow shapes. 
 You can hover over a brow or tap it to see how it looks on the illustration.
 
+[Live Demo](https://ai-brow-advisor.vercel.app/)
 
 ## Features
 
