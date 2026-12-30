@@ -1,8 +1,8 @@
 # AI Brow Advisor
 
-An interactive web application that uses facial landmark detection to recommend eyebrow styles based on facial proportions.
+I built this React app to explore how computer vision could help someone try out different eyebrow shapes. 
+You can hover over a brow or tap it to see how it looks on the illustration.
 
-Built with React, JavaScript, Vite, and Google MediaPipe.
 
 ## Features
 
